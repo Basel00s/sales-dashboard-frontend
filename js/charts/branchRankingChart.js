@@ -1,6 +1,6 @@
 // branchRankingChart.js
 // Horizontal bars: total revenue per branch, best branch on top.
-// Data: by-branch.json = [{ branch, country, revenue, profit, units, ... }, ...]
+// Data: [{ branch, country, revenue, units, ... }, ...]
 // Answers: "Which branches perform best and worst?"
 
 // Step 1: sort from highest to lowest revenue
