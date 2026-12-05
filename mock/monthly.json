@@ -1,0 +1,194 @@
+[
+  {
+    "date": "2024-01-01",
+    "year": 2024,
+    "month": 1,
+    "revenue": 1203040,
+    "profit": 441372,
+    "units": 6657
+  },
+  {
+    "date": "2024-02-01",
+    "year": 2024,
+    "month": 2,
+    "revenue": 1190750,
+    "profit": 435504,
+    "units": 6551
+  },
+  {
+    "date": "2024-03-01",
+    "year": 2024,
+    "month": 3,
+    "revenue": 1327165,
+    "profit": 486640,
+    "units": 7331
+  },
+  {
+    "date": "2024-04-01",
+    "year": 2024,
+    "month": 4,
+    "revenue": 1343280,
+    "profit": 493286,
+    "units": 7477
+  },
+  {
+    "date": "2024-05-01",
+    "year": 2024,
+    "month": 5,
+    "revenue": 1377010,
+    "profit": 503881,
+    "units": 7611
+  },
+  {
+    "date": "2024-06-01",
+    "year": 2024,
+    "month": 6,
+    "revenue": 1372330,
+    "profit": 504533,
+    "units": 7651
+  },
+  {
+    "date": "2024-07-01",
+    "year": 2024,
+    "month": 7,
+    "revenue": 1252785,
+    "profit": 458382,
+    "units": 6884
+  },
+  {
+    "date": "2024-08-01",
+    "year": 2024,
+    "month": 8,
+    "revenue": 1254990,
+    "profit": 461284,
+    "units": 6994
+  },
+  {
+    "date": "2024-09-01",
+    "year": 2024,
+    "month": 9,
+    "revenue": 1384135,
+    "profit": 507689,
+    "units": 7649
+  },
+  {
+    "date": "2024-10-01",
+    "year": 2024,
+    "month": 10,
+    "revenue": 1442270,
+    "profit": 528982,
+    "units": 7991
+  },
+  {
+    "date": "2024-11-01",
+    "year": 2024,
+    "month": 11,
+    "revenue": 1803730,
+    "profit": 662047,
+    "units": 9976
+  },
+  {
+    "date": "2024-12-01",
+    "year": 2024,
+    "month": 12,
+    "revenue": 1883840,
+    "profit": 690282,
+    "units": 10427
+  },
+  {
+    "date": "2025-01-01",
+    "year": 2025,
+    "month": 1,
+    "revenue": 1285220,
+    "profit": 472150,
+    "units": 7141
+  },
+  {
+    "date": "2025-02-01",
+    "year": 2025,
+    "month": 2,
+    "revenue": 1296385,
+    "profit": 475227,
+    "units": 7172
+  },
+  {
+    "date": "2025-03-01",
+    "year": 2025,
+    "month": 3,
+    "revenue": 1435995,
+    "profit": 527689,
+    "units": 7994
+  },
+  {
+    "date": "2025-04-01",
+    "year": 2025,
+    "month": 4,
+    "revenue": 1443710,
+    "profit": 529289,
+    "units": 7992
+  },
+  {
+    "date": "2025-05-01",
+    "year": 2025,
+    "month": 5,
+    "revenue": 1511055,
+    "profit": 554790,
+    "units": 8385
+  },
+  {
+    "date": "2025-06-01",
+    "year": 2025,
+    "month": 6,
+    "revenue": 1535330,
+    "profit": 562821,
+    "units": 8482
+  },
+  {
+    "date": "2025-07-01",
+    "year": 2025,
+    "month": 7,
+    "revenue": 1362120,
+    "profit": 499426,
+    "units": 7530
+  },
+  {
+    "date": "2025-08-01",
+    "year": 2025,
+    "month": 8,
+    "revenue": 1367365,
+    "profit": 501710,
+    "units": 7617
+  },
+  {
+    "date": "2025-09-01",
+    "year": 2025,
+    "month": 9,
+    "revenue": 1507670,
+    "profit": 551494,
+    "units": 8319
+  },
+  {
+    "date": "2025-10-01",
+    "year": 2025,
+    "month": 10,
+    "revenue": 1576460,
+    "profit": 577955,
+    "units": 8745
+  },
+  {
+    "date": "2025-11-01",
+    "year": 2025,
+    "month": 11,
+    "revenue": 1975050,
+    "profit": 725623,
+    "units": 10962
+  },
+  {
+    "date": "2025-12-01",
+    "year": 2025,
+    "month": 12,
+    "revenue": 2044825,
+    "profit": 748527,
+    "units": 11211
+  }
+]
