@@ -11,7 +11,7 @@ function rankPrepareData(rows) {
 // Step 2: create the empty chart
 function rankCreateChart(root) {
   return root.container.children.push(am5xy.XYChart.new(root, {
-    panX: false, panY: false, layout: root.verticalLayout,
+    panX: false, panY: false, layout: root.verticalLayout, paddingRight: 50,
   }));
 }
 
