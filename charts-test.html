@@ -37,11 +37,13 @@
 
 <body>
 
+    <!-- Page title -->
     <header>
         <h1>Nexora Global - Sales Dashboard</h1>
         <p>Charts test page (Person C)</p>
     </header>
 
+    <!-- Shows "Loading data..." and then the result of loading -->
     <p id="status">Loading data...</p>
 
     <!-- KPI numbers -->
@@ -60,33 +62,40 @@
         </select>
     </section>
 
+    <!-- All the charts, each one inside its own card -->
     <main class="grid">
 
+        <!-- Line chart: revenue for every month -->
         <section class="card wide">
             <h2>Monthly revenue trend</h2>
             <div id="trendDiv" class="chart"></div>
         </section>
 
+        <!-- Bar chart: total revenue of each branch -->
         <section class="card">
             <h2>Revenue per branch</h2>
             <div id="rankDiv" class="chart"></div>
         </section>
 
+        <!-- Donut chart: share of revenue for each category -->
         <section class="card">
             <h2>Revenue share per category</h2>
             <div id="categoryDiv" class="chart"></div>
         </section>
 
+        <!-- World map: one bubble per branch -->
         <section class="card wide">
             <h2>Where our sales are (bubble size = revenue)</h2>
             <div id="mapDiv" class="chart tall"></div>
         </section>
 
+        <!-- Stacked columns: categories inside each branch -->
         <section class="card wide">
             <h2>Which categories drive each branch?</h2>
             <div id="stackedDiv" class="chart"></div>
         </section>
 
+        <!-- Bar chart: the 10 best products (choose revenue or units) -->
         <section class="card">
             <h2>Top 10 products</h2>
             <div class="radios">
@@ -96,16 +105,19 @@
             <div id="productsDiv" class="chart"></div>
         </section>
 
+        <!-- Bubble chart: product price against units sold -->
         <section class="card">
             <h2>Price vs units sold (bubble size = revenue)</h2>
             <div id="scatterDiv" class="chart"></div>
         </section>
 
+        <!-- Gauge: how close we are to the target -->
         <section class="card">
             <h2>Target achievement</h2>
             <div id="gaugeDiv" class="chart"></div>
         </section>
 
+        <!-- Columns and line: monthly revenue against the monthly target -->
         <section class="card">
             <h2>Monthly revenue vs target</h2>
             <p class="hint">Green = target reached, red = below target</p>
