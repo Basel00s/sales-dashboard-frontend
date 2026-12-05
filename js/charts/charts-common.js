@@ -18,6 +18,7 @@ const ChartUtils = {
   COLORS_OK: "#10ac84",
   COLORS_BAD: "#ee5253",
 
+  // Returns the color for a category name (grey if the name is not in the list)
   categoryColor(name) {
     return ChartUtils.CATEGORY_COLORS[name] || "#7f8c8d";
   },
