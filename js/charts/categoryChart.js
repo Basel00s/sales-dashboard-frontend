@@ -1,6 +1,6 @@
 // categoryChart.js
 // Donut chart: share of revenue per product category.
-// Data: by-category.json = [{ category, revenue, profit, units }, ...]
+// Data (from /sales/by-category): [{ category, revenue, units }, ...]
 // Answers: "Which product categories bring the most revenue?"
 
 // Step 1: sort the categories from highest to lowest revenue
