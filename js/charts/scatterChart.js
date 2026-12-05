@@ -7,7 +7,7 @@
 // Step 1: create the empty chart
 function scatterCreateChart(root) {
   return root.container.children.push(am5xy.XYChart.new(root, {
-    panX: true, panY: true, wheelX: "panX", wheelY: "zoomX", layout: root.verticalLayout,
+    panX: true, panY: true, wheelX: "panX", wheelY: "zoomX", layout: root.verticalLayout, paddingRight: 50,
   }));
 }
 
@@ -35,6 +35,8 @@ function scatterAddSeries(root, chart, axes, rows, category, maxRevenue) {
     fill: color, stroke: color,
   }));
   series.strokes.template.set("strokeOpacity", 0); // no line, bubbles only
+  // the legend has no marker for a hidden line, so draw a colored dot in its text
+  series.set("legendLabelText", "[" + ChartUtils.categoryColor(category) + "]●[/] {name}");
 
   series.bullets.push(function (root, series, dataItem) {
     const d = dataItem.dataContext;
