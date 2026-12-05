@@ -1,8 +1,8 @@
 // topProductsChart.js
 // Horizontal bars: top 10 products by the chosen metric.
-// Data: by-product.json = [{ product, category, revenue, profit, units, ... }, ...]
-// metric = "revenue" | "profit" | "units" (chosen with radio buttons on the page)
-// Answers: "Which products are best sellers, and which are the most profitable?"
+// Data (from /sales/by-product): [{ product, category, revenue, units, ... }, ...]
+// metric = "revenue" | "units" (chosen with radio buttons on the page)
+// Answers: "Which products are best sellers, and which bring the most revenue?"
 
 // Step 1: sort by the chosen metric and keep the first 10
 function topPrepareData(rows, metric) {
