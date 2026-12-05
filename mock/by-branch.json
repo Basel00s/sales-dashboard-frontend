@@ -1,0 +1,112 @@
+[
+  {
+    "branch_id": 7,
+    "branch": "New York",
+    "country": "United States",
+    "country_code": "US",
+    "latitude": 40.71,
+    "longitude": -74.01,
+    "revenue": 4859330,
+    "profit": 1791716,
+    "units": 27174
+  },
+  {
+    "branch_id": 9,
+    "branch": "Tokyo",
+    "country": "Japan",
+    "country_code": "JP",
+    "latitude": 35.68,
+    "longitude": 139.69,
+    "revenue": 4695710,
+    "profit": 1686940,
+    "units": 24759
+  },
+  {
+    "branch_id": 4,
+    "branch": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "latitude": 51.51,
+    "longitude": -0.13,
+    "revenue": 3847780,
+    "profit": 1418041,
+    "units": 21515
+  },
+  {
+    "branch_id": 1,
+    "branch": "Cairo HQ",
+    "country": "Egypt",
+    "country_code": "EG",
+    "latitude": 30.04,
+    "longitude": 31.24,
+    "revenue": 3750435,
+    "profit": 1373024,
+    "units": 20844
+  },
+  {
+    "branch_id": 5,
+    "branch": "Berlin",
+    "country": "Germany",
+    "country_code": "DE",
+    "latitude": 52.52,
+    "longitude": 13.4,
+    "revenue": 3326465,
+    "profit": 1225095,
+    "units": 18561
+  },
+  {
+    "branch_id": 2,
+    "branch": "Dubai",
+    "country": "United Arab Emirates",
+    "country_code": "AE",
+    "latitude": 25.2,
+    "longitude": 55.27,
+    "revenue": 3168660,
+    "profit": 1164594,
+    "units": 17606
+  },
+  {
+    "branch_id": 10,
+    "branch": "Mumbai",
+    "country": "India",
+    "country_code": "IN",
+    "latitude": 19.08,
+    "longitude": 72.88,
+    "revenue": 3155665,
+    "profit": 1159811,
+    "units": 17578
+  },
+  {
+    "branch_id": 3,
+    "branch": "Riyadh",
+    "country": "Saudi Arabia",
+    "country_code": "SA",
+    "latitude": 24.71,
+    "longitude": 46.68,
+    "revenue": 2975925,
+    "profit": 1093494,
+    "units": 16519
+  },
+  {
+    "branch_id": 6,
+    "branch": "Paris",
+    "country": "France",
+    "country_code": "FR",
+    "latitude": 48.86,
+    "longitude": 2.35,
+    "revenue": 2959715,
+    "profit": 1090212,
+    "units": 16557
+  },
+  {
+    "branch_id": 8,
+    "branch": "Toronto",
+    "country": "Canada",
+    "country_code": "CA",
+    "latitude": 43.65,
+    "longitude": -79.38,
+    "revenue": 2436825,
+    "profit": 897656,
+    "units": 13636
+  }
+]
