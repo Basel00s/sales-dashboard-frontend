@@ -14,7 +14,7 @@ function topPrepareData(rows, metric) {
 // Step 2: create the empty chart
 function topCreateChart(root) {
   return root.container.children.push(am5xy.XYChart.new(root, {
-    panX: false, panY: false, layout: root.verticalLayout,
+    panX: false, panY: false, layout: root.verticalLayout, paddingRight: 50,
   }));
 }
 
