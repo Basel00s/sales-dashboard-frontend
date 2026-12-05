@@ -1,6 +1,6 @@
 // gaugeChart.js
 // Gauge: how close we are to the revenue target (100% = target reached).
-// Data: kpis.json -> target_achievement (1.008 means 100.8%)
+// Data: kpis.target_achievement (1.008 means 100.8%)
 // Answers: "Are we hitting our target?"
 
 // Step 1: create the circular chart (a half-open circle)
