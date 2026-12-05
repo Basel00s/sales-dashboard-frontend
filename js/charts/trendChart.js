@@ -1,6 +1,6 @@
 // trendChart.js
 // Line chart: monthly revenue (shows trend and seasonality).
-// Data: monthly.json = [{ date: "2024-01-01", revenue, profit, units }, ...]
+// Data (from /sales/monthly): [{ date: "2024-01-01", revenue, units }, ...]
 // The chart is built in small steps; the main function at the bottom calls them in order.
 
 // Step 1: turn the date text into a timestamp (date axes need timestamps)
