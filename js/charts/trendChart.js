@@ -13,7 +13,7 @@ function trendPrepareData(rows) {
 // Step 2: create the empty chart with a hover cursor
 function trendCreateChart(root) {
   const chart = root.container.children.push(am5xy.XYChart.new(root, {
-    panX: true, wheelX: "panX", wheelY: "zoomX", layout: root.verticalLayout,
+    panX: true, wheelX: "panX", wheelY: "zoomX", layout: root.verticalLayout, paddingRight: 50,
   }));
   chart.set("cursor", am5xy.XYCursor.new(root, { behavior: "none" }));
   return chart;
