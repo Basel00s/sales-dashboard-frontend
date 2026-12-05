@@ -13,6 +13,7 @@ function categoryCreateChart(root) {
   return root.container.children.push(am5percent.PieChart.new(root, {
     layout: root.verticalLayout,
     innerRadius: am5.percent(50),
+    paddingBottom: 30, // room under the legend so it does not touch the amCharts logo
   }));
 }
 
@@ -25,7 +26,8 @@ function categoryAddSeries(root, chart, data) {
   series.get("colors").set("colors", data.map(function (d) {
     return am5.color(ChartUtils.categoryColor(d.category));
   }));
-  series.labels.template.set("text", "{category}: {valuePercentTotal.formatNumber('0.0')}%");
+  // only the percent on the slice (the legend shows the names), so the labels fit
+  series.labels.template.set("text", "{valuePercentTotal.formatNumber('0.0')}%");
   series.slices.template.set("tooltipText", "{category}: ${value.formatNumber('#,###')}");
   series.data.setAll(data);
   series.appear(800);
@@ -37,6 +39,7 @@ function categoryAddLegend(root, chart, series) {
   const legend = chart.children.push(am5.Legend.new(root, {
     centerX: am5.p50, x: am5.p50, marginTop: 15,
   }));
+  legend.valueLabels.template.set("forceHidden", true); // names only
   legend.data.setAll(series.dataItems);
 }
 
