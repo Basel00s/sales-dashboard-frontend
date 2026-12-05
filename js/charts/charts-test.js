@@ -20,6 +20,7 @@ const BRANCH_PLACES = {
     "Nexora Tokyo": { latitude: 35.68, longitude: 139.69, country: "Japan" },
 };
 
+// Here we keep all the data after it is loaded (an empty object at the start)
 let DATA = {};   // all loaded data, filled once at start
 
 // Load all the API endpoints at the same time
@@ -33,6 +34,7 @@ Promise.all([
     fetch(API_BASE + "/sales/by-product").then(function (r) { return r.json(); }),
     fetch(API_BASE + "/targets/monthly").then(function (r) { return r.json(); }),
 ])
+    // When all the fetch calls are done, "results" holds the answers in the same order
     .then(function (results) {
         const kpis = results[0];
         DATA.filters = results[1];
@@ -101,6 +103,7 @@ Promise.all([
             r.onchange = drawProducts;
         });
     })
+    // If anything above fails, show a message on the page
     .catch(function (error) {
         document.getElementById("status").textContent =
             "Could not load data. Is the API running? Check API_BASE in this file.";
