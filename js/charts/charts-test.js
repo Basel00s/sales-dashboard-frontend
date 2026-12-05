@@ -41,6 +41,7 @@ Promise.all([
         DATA.kpis = {
             revenue: kpis.total_revenue,
             units: kpis.total_units,
+            top_branch: kpis.top_branch.name,
             target_achievement: kpis.target_attainment_pct / 100,
         };
 
