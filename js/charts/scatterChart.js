@@ -1,7 +1,7 @@
 // scatterChart.js
 // Scatter (bubble) chart: unit price vs units sold, one bubble per product.
 // Bubble size = revenue, bubble color = category.
-// Data: by-product.json = [{ product, category, unit_price, units, revenue, ... }, ...]
+// Data (from /sales/by-product): [{ product, category, unit_price, units, revenue, ... }, ...]
 // Answers: "Do cheap products sell more units, and which products earn the most?"
 
 // Step 1: create the empty chart
