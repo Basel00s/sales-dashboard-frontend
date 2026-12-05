@@ -1,8 +1,7 @@
 // stackedChart.js
 // Stacked columns: for each branch, how much each category contributes.
-// Data (wide format): by-branch-category.json = [{ branch: "Cairo HQ", Electronics: 1, ... }, ...]
-// The same chart shows revenue, profit or units: pass a different file and
-// a metric name ("revenue" | "profit" | "units") for the axis title.
+// Data (wide format): [{ branch: "Nexora Cairo", Laptops: 1, Software: 2, ... }, ...]
+// The metric name ("revenue") is only used for the axis title.
 // Answers: "Which categories drive each branch?"
 
 // Step 1: the category names are all the keys except "branch"
