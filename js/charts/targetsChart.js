@@ -1,7 +1,7 @@
 // targetsChart.js
 // Monthly revenue (columns) against the monthly target (line).
 // Green column = target reached, red column = month below target.
-// Data: targets-monthly.json = [{ date: "2024-01-01", revenue, target }, ...]
+// Data (from /targets/monthly): [{ date: "2024-01-01", revenue, target }, ...]
 // Answers: "Which months are below target?"
 
 // Step 1: turn the date text into a timestamp
